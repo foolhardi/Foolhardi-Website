@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writings</title>
+    <link rel="icon" type="image/x-icon" href="pixels/gloomy.gif">
+    <style>
+        @font-face {
+          font-family: "Averia";
+          src:
+            local("Averia"),
+            url("font/Averia-Regular.ttf") format("opentype") 
+            }
+        
+            h1 , h2 {
+                font-family: Averia;
+                color: rgb(209, 148, 179);
+            }
+        
+            h3 , p , li , a , ul, summary {
+                font-family: Averia;
+                color: rgb(252, 252, 252);
+               
+            }
+
+            body {
+                background-image: url(bgimg/greypolka.png);
+            }
+
+            .navbutton {
+        border: 2px;
+        border-color: rgb(255, 255, 255);
+        border-style: solid;
+        border-radius: 9px;
+        padding: 10px;
+        margin: 0px;
+        display: block;
+        text-align: center;
+        text-decoration: none;
+
+    }
+
+            .book {
+            border: 7px solid black;
+            background-color: white;
+            border-radius: 15px;
+            margin: 90px 700px;
+            padding: 0 4px;
+            width: 1000px; /* adjust size */
+            max-width: 100%;
+            aspect-ratio: 3 / 2;
+            display: flex;
+            }
+            .pageL,	.pageR {
+            height: 100%;
+            width: 50%;
+            display: inline-block;
+            position: relative;
+            border-radius: 10px;
+            }
+            .pageL {
+            border-left: 1px grey solid;
+            }
+            .pageR { 
+            border-right: 1px grey solid;
+            }
+            .seam {
+            width: 7px;
+            background:
+                linear-gradient(to right,
+                white, grey, white);
+            }
+                
+
+
+</style>
+</head>
+<body>
+    <div class="nav">
+
+    
+        <a class="navbutton" href="diary.html">diary</a>
+        <br>
+        <a class="navbutton" href="moors.html">The Moors</a>
+        <br>
+        <a class="navbutton" href="truism.html">Truisms</a>
+
+        <a class="navbutton" href="index.html">Home?</a>
+
+
+    </div>
+
+
+    <div class="book">
+        <div class="pageL">
+          		
+        </div>
+        <div class="seam"></div>
+        <div class="pageR">
+          <img src="img/clover.png">
+        </div>
+      </div>
+</body>
+</html>
